@@ -1,0 +1,6 @@
+{
+    "id": 3,
+    "firstname": "John",
+    "lastname": "Wick", 
+    "rent": {"1":2 , "2" : 3}
+}
